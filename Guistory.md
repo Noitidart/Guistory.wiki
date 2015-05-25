@@ -1,4 +1,6 @@
-Redesigns the history GUI so that it is now in a tab. Enables searchability of website content in history. Features more powerful sort orders. This add-on is needed for a few reasons:
+Redesigns the history GUI so that it is now in a tab. Enables searchability of website content in history. Features more powerful sort orders.
+
+### Why is this add-on needed?
  * It is currently not possible to search the content of websites in history
  * If we want to search for a website visited during a time range between two dates it is not possible
  * Not possible to view by site in threaded manner (see [AMO :: History in Threads](https://addons.mozilla.org/en-US/firefox/addon/history-in-threads/?src=search))
